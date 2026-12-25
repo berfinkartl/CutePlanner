@@ -25,7 +25,7 @@ Tüm veriler yalnızca kendi bilgisayarında (`%AppData%\CutePlanner`) saklanır
 
 Gereksinimler: Windows 10/11, Visual Studio 2022+ ve .NET 10 SDK (Windows Forms).
 
-1. Depoyu klonla: `git clone https://github.com/<kullanici-adi>/CutePlanner.git`
+1. Depoyu klonla: `git clone https://github.com/<berfinkartl>/CutePlanner.git`
 2. `CutePlanner.sln` dosyasını Visual Studio ile aç.
 3. **Build → Rebuild Solution**, ardından `F5` ile çalıştır.
 
