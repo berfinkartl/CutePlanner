@@ -52,6 +52,15 @@ Gereksinimler: Windows 10/11, Visual Studio 2022+ ve .NET 10 SDK (Windows Forms)
 | `OzelKontroller.cs` | Özel butonlar, kaydırıcılar, kartlar |
 | `Form1*.cs` | Ana pencere, bölümler, düzenleyici, hakkında |
 <img width="2880" height="1920" alt="Ekran Görüntüsü (527)" src="https://github.com/user-attachments/assets/b6b921f9-a760-4d7b-86e2-8d00988a5159" />
+<img width="2880" height="1920" alt="Ekran Görüntüsü (528)" src="https://github.com/user-attachments/assets/7f2e7912-5c12-4204-9373-28af73fff75d" />
+<img width="2880" height="1920" alt="Ekran Görüntüsü (529)" src="https://github.com/user-attachments/assets/17e017f6-cbb0-4b7c-8b58-05dcfe3c9a78" />
+<img width="2880" height="1920" alt="Ekran Görüntüsü (530)" src="https://github.com/user-attachments/assets/0a586a48-e1b3-4f54-bccd-8c61c9485bd6" />
+<img width="2880" height="1920" alt="Ekran Görüntüsü (531)" src="https://github.com/user-attachments/assets/97a73c1d-946f-427a-bf77-e2948035558c" />
+<img width="2880" height="1920" alt="Ekran Görüntüsü (532)" src="https://github.com/user-attachments/assets/ccf328c7-a429-46f5-8582-2302cefd9ef7" />
+<img width="2880" height="1920" alt="Ekran Görüntüsü (533)" src="https://github.com/user-attachments/assets/8540c91a-18ed-4ad1-8531-a6d85caa6088" />
+
+
+
 
 
 ## Geri bildirim
