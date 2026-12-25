@@ -51,6 +51,8 @@ Gereksinimler: Windows 10/11, Visual Studio 2022+ ve .NET 10 SDK (Windows Forms)
 | `SayfaTuvali.cs` | Düzenleme tuvali (seçme, taşıma, yazı, çizim) |
 | `OzelKontroller.cs` | Özel butonlar, kaydırıcılar, kartlar |
 | `Form1*.cs` | Ana pencere, bölümler, düzenleyici, hakkında |
+<img width="2880" height="1920" alt="Ekran Görüntüsü (527)" src="https://github.com/user-attachments/assets/b6b921f9-a760-4d7b-86e2-8d00988a5159" />
+
 
 ## Geri bildirim
 
