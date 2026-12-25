@@ -65,10 +65,6 @@ Gereksinimler: Windows 10/11, Visual Studio 2022+ ve .NET 10 SDK (Windows Forms)
 
 
 
-## Geri bildirim
-
-İstek, öneri ve hata bildirimleri için: **berfkartal34@gmail.com**
-
 ## Lisans
 
 MIT. Ayrıntılar için `LICENSE` dosyasına bak.
