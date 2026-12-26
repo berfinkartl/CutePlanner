@@ -21,14 +21,12 @@ Kapağını kendin tasarla, sayfalara yazı / fotoğraf / sticker / çizim ekle,
 
 Tüm veriler yalnızca kendi bilgisayarında (`%AppData%\CutePlanner`) saklanır.
 
-## Kurulum
+## 📥 İndirme ve Kullanım
 
-Gereksinimler: Windows 10/11, Visual Studio 2022+ ve .NET 10 SDK (Windows Forms).
+Kurulum gerektirmez. Aşağıdaki bağlantıdan doğrudan indirip çalıştırabilirsiniz:
 
-1. Depoyu klonla: `git clone https://github.com/<berfinkartl>/CutePlanner.git`
-2. `CutePlanner.sln` dosyasını Visual Studio ile aç.
-3. **Build → Rebuild Solution**, ardından `F5` ile çalıştır.
-
+sha256:c5128b4b5238b88712462d4c567d00a3fea589050707589507c292e201480a62
+> Not: Windows Defender / SmartScreen "Bilinmeyen yayıncı" uyarısı verirse **Ek bilgi > Yine de çalıştır** seçeneğine tıklayarak açabilirsiniz.
 ## Klavye kısayolları
 
 | Kısayol | İşlev |
