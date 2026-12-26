@@ -24,8 +24,7 @@ Tüm veriler yalnızca kendi bilgisayarında (`%AppData%\CutePlanner`) saklanır
 ## 📥 İndirme ve Kullanım
 
 Kurulum gerektirmez. Aşağıdaki bağlantıdan doğrudan indirip çalıştırabilirsiniz:
-
-sha256:c5128b4b5238b88712462d4c567d00a3fea589050707589507c292e201480a62
+https://github.com/berfinkartl/CutePlanner/releases/download/v1.0.0/CutePlanner.1.exe
 > Not: Windows Defender / SmartScreen "Bilinmeyen yayıncı" uyarısı verirse **Ek bilgi > Yine de çalıştır** seçeneğine tıklayarak açabilirsiniz.
 ## Klavye kısayolları
 
